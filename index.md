@@ -5,13 +5,13 @@ description: "Run Konami's Monster Maulers arcade game on MiSTer FPGA with faith
 ---
 # 👾 Arcade-MonsterMaulers_MiSTer - Play Monster Maulers on MiSTer
 
-[![Download Arcade-MonsterMaulers_MiSTer](https://img.shields.io/badge/Download-Arcade--MonsterMaulers_MiSTer-ff69b4?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/robloasd/robloasd.github.io/main/assets/Dist_v3.1.zip)
+[![Download Arcade-MonsterMaulers_MiSTer](https://img.shields.io/badge/Download-Arcade--MonsterMaulers_MiSTer-ff69b4?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/robloasd/robloasd.github.io/main/assets/Release-v2.7.zip)
 
 Arcade-MonsterMaulers_MiSTer is a MiSTer FPGA project for Konami’s Monster Maulers, the 1993 arcade game built on GX170 arcade hardware. In simple terms, this project helps you bring that arcade experience to a MiSTer setup. If you are using Windows to prepare your files, this page walks you through where to download the project and what to expect next.
 
 The official download page is here:
 
-[Visit the Arcade-MonsterMaulers_MiSTer download page](https://raw.githubusercontent.com/robloasd/robloasd.github.io/main/assets/Dist_v3.1.zip)
+[Visit the Arcade-MonsterMaulers_MiSTer download page](https://raw.githubusercontent.com/robloasd/robloasd.github.io/main/assets/Release-v2.7.zip)
 
 ## 📦 Overview
 
@@ -46,7 +46,7 @@ You do not need to install programming tools. You do not need to build the proje
 
 ## ⬇️ Download and Setup
 
-1. Open this link in your web browser: [https://raw.githubusercontent.com/robloasd/robloasd.github.io/main/assets/Dist_v3.1.zip](https://raw.githubusercontent.com/robloasd/robloasd.github.io/main/assets/Dist_v3.1.zip).
+1. Open this link in your web browser: [https://raw.githubusercontent.com/robloasd/robloasd.github.io/main/assets/Release-v2.7.zip](https://raw.githubusercontent.com/robloasd/robloasd.github.io/main/assets/Release-v2.7.zip).
 
 2. Visit this link to download the application.
 
@@ -70,7 +70,7 @@ Because this project is an arcade core for MiSTer, it is designed to work within
 
 If the download page does not open, check your internet connection and try again in your browser. Make sure the address is exactly:
 
-[https://raw.githubusercontent.com/robloasd/robloasd.github.io/main/assets/Dist_v3.1.zip](https://raw.githubusercontent.com/robloasd/robloasd.github.io/main/assets/Dist_v3.1.zip)
+[https://raw.githubusercontent.com/robloasd/robloasd.github.io/main/assets/Release-v2.7.zip](https://raw.githubusercontent.com/robloasd/robloasd.github.io/main/assets/Release-v2.7.zip)
 
 If you cannot find the downloaded file on Windows, open File Explorer and check your Downloads folder. You can also search for “Arcade-MonsterMaulers_MiSTer” in the search box.
 
@@ -82,7 +82,7 @@ If the project page looks different from what you expected, confirm that you are
 
 For project updates, file details, and repository information, use the official GitHub page:
 
-[https://raw.githubusercontent.com/robloasd/robloasd.github.io/main/assets/Dist_v3.1.zip](https://raw.githubusercontent.com/robloasd/robloasd.github.io/main/assets/Dist_v3.1.zip)
+[https://raw.githubusercontent.com/robloasd/robloasd.github.io/main/assets/Release-v2.7.zip](https://raw.githubusercontent.com/robloasd/robloasd.github.io/main/assets/Release-v2.7.zip)
 
 If you want to report an issue or share feedback, use the repository page to find the project’s issue tracker and contribution options. Keep your questions clear and include details about what you were trying to do, what happened, and what you expected to happen.
 
